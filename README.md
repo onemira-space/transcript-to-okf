@@ -1,6 +1,6 @@
 # transcript-to-okf
 
-Zero-dependency, 100% offline CLI and Node.js ESM library to migrate existing voice and meeting transcripts from **Otter.ai (`.txt`), Plaud Note / Plaud Desktop (`.txt`/`.md`), HiNotes / HiDock (`.txt`), Notta (`.txt`), Microsoft Teams / Zoom (`.vtt`), and Sony / Philips / Whisper (`.srt`)** into deterministic **Google Open Knowledge Format (`OKF v0.2`)** Markdown files for **Obsidian**, **Claude Desktop / Claude Code MCP**, **Cursor**, and **OneMira Desktop**.
+Zero-dependency, 100% offline CLI and Node.js ESM library to migrate existing voice and meeting transcripts from **Otter.ai (`.txt`), bracketed timestamp logs (`.txt`/`.md`), HiNotes (`.txt`), Notta (`.txt`), Microsoft Teams / Zoom (`.vtt`), and Whisper / SubRip (`.srt`)** into deterministic **Open Knowledge Format (`OKF v0.2`)** Markdown files for **Obsidian**, **Claude Desktop / Claude Code MCP**, and **Cursor**.
 
 ## Why This Exists
 
@@ -30,14 +30,10 @@ transcript-to-okf --in ./meeting.vtt --title "Q4 Architecture Review" --topic "P
 
 ## Related Open-Source Tools & Documentation
 
-- **Obsidian & Local Markdown Voice Workflow**: <https://onemira.com/blogs/ai-voice-recorder-for-obsidian-and-local-markdown>
-- **Google OKF Local Wiki Architecture**: <https://onemira.com/docs/daily-use/local-wiki>
-- **Subscription-Free AI Voice Recorder Guide ($0/Mo Local AI)**: <https://onemira.com/ai-voice-recorder-without-subscription>
-- **OneMira C1 Standalone AI Voice Recorder**: <https://onemira.com/products/c1>
-- **Companion Tools**: [`okf-markdown`](https://github.com/onemira-space/okf-markdown) · [`meeting-minutes-md`](https://github.com/onemira-space/meeting-minutes-md) · [`ai-voice-recorder-tco-dataset`](https://github.com/onemira-space/ai-voice-recorder-tco-dataset) · [`homebrew-tap`](https://github.com/onemira-space/homebrew-tap)
+- **Documentation**: <https://onemira-space.github.io/transcript-to-okf/>
+- **[`okf-wiki-mcp`](https://github.com/onemira-space/okf-wiki-mcp)** - Zero-dependency read-only offline Model Context Protocol (`MCP`) server & CLI for local OKF v0.2 and Obsidian Markdown meeting vaults (`brew install onemira-space/tap/okf-wiki-mcp` · [Docs](https://onemira-space.github.io/okf-wiki-mcp/)).
+- **[`okf-markdown`](https://github.com/onemira-space/okf-markdown)** - Zero-dependency OKF v0.2 YAML frontmatter validator and `[[wiki-link]]` graph linter (`Node.js`, `Python`, `Rust`).
 
 ## License
 
-MIT © OneMira Builders
-
-- **[okf-wiki-mcp](https://github.com/onemira-space/okf-wiki-mcp)** — Zero-dependency offline Model Context Protocol (`MCP`) server & CLI for local Google OKF v0.2 and Obsidian Markdown meeting vaults (`brew install onemira-space/tap/okf-wiki-mcp` · [Docs](https://onemira-space.github.io/okf-wiki-mcp/) · [OneMira MCP Guide](https://onemira.com/docs/mcp-integration)).
+MIT © OneMira Open Source

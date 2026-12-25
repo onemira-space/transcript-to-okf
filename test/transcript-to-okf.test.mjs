@@ -9,7 +9,7 @@ import {detectFormat, parseTranscript, toOkfMarkdown} from '../src/index.mjs';
 test('migrates Otter.ai .txt export and strips footer cleanly', () => {
   const sample = [
     ' Maya Lin  0:04',
-    'Let us review the Q4 hardware margin and local AI roadmap.',
+    'Let us review the Q4 platform latency and local AI roadmap.',
     '',
     'David Park  1:15',
     'Agreed, zero cloud upload keeps legal review fast.',
