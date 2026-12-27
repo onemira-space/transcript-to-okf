@@ -12,10 +12,8 @@ Switching away from per-minute or monthly cloud recorder subscriptions often lea
 # Run directly via npx (Node.js >= 18)
 npx github:onemira-space/transcript-to-okf --in ./otter-exports --out ./ObsidianVault/Meetings
 
-# Or install on macOS / Linux via Homebrew
-brew tap onemira-space/tap
-brew install transcript-to-okf
-transcript-to-okf --in ./meeting.vtt --title "Q4 Architecture Review" --topic "Platform"
+# Convert a single WebVTT recording with explicit title and topic
+npx github:onemira-space/transcript-to-okf --in ./meeting.vtt --title "Q4 Architecture Review" --topic "Platform"
 ```
 
 ## Supported Export Formats (Auto-Detected)
@@ -31,7 +29,7 @@ transcript-to-okf --in ./meeting.vtt --title "Q4 Architecture Review" --topic "P
 ## Related Open-Source Tools & Documentation
 
 - **Documentation**: <https://onemira-space.github.io/transcript-to-okf/>
-- **[`okf-wiki-mcp`](https://github.com/onemira-space/okf-wiki-mcp)** - Zero-dependency read-only offline Model Context Protocol (`MCP`) server & CLI for local OKF v0.2 and Obsidian Markdown meeting vaults (`brew install onemira-space/tap/okf-wiki-mcp` · [Docs](https://onemira-space.github.io/okf-wiki-mcp/)).
+- **[`okf-wiki-mcp`](https://github.com/onemira-space/okf-wiki-mcp)** - Zero-dependency read-only offline Model Context Protocol (`MCP`) server & CLI for local OKF v0.2 and Obsidian Markdown meeting vaults ([Docs](https://onemira-space.github.io/okf-wiki-mcp/)).
 - **[`okf-markdown`](https://github.com/onemira-space/okf-markdown)** - Zero-dependency OKF v0.2 YAML frontmatter validator and `[[wiki-link]]` graph linter (`Node.js`, `Python`, `Rust`).
 
 ## License

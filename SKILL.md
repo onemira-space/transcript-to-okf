@@ -9,8 +9,6 @@ Run offline with zero cloud uploads:
 
 ```bash
 npx github:onemira-space/transcript-to-okf --in ./exports --out ./vault/Sessions --topic "Client-Sync"
-# or via Homebrew:
-brew tap onemira-space/tap && brew install transcript-to-okf
 ```
 
 Documentation: <https://onemira-space.github.io/transcript-to-okf/>
